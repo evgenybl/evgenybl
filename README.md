@@ -1,6 +1,6 @@
 # Evgeny Blekhman
 
-**AI & Automation Specialist | Practical AI Training & Workshops | Business Automation & Integrations | 10+ Years in IT, Delivering Business-Critical Solutions**
+**AI Implementation & Automation Specialist | Practical AI Training & Workshops | Business Automation & Integrations | 10+ Years in IT**
 
 I help businesses identify where work gets stuck and build practical AI and automation solutions that make everyday operations easier.
 
@@ -51,6 +51,6 @@ Today, I work with Claude Code, ChatGPT, n8n, APIs, Microsoft 365 and workflow a
 - **AI adoption and training:** practical workshops, team sessions and one-to-one guidance built around real tasks.
 - **Solution development:** turn a business problem into a clearly scoped, tested solution, from discovery through implementation.
 
-I work in Hebrew and English.
+I work in Hebrew, English and Russian.
 
 If you have a process that takes too much time, creates unnecessary manual work or keeps getting stuck, send me a message on [LinkedIn](https://www.linkedin.com/in/evgeny-blekhman/). I would be interested to understand what a better outcome would look like for your business.
