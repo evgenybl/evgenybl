@@ -2,55 +2,39 @@
 
 **AI Implementation & Automation Specialist | Practical AI Training & Workshops | Business Automation & Integrations | 10+ Years in IT**
 
-I help businesses identify where work gets stuck and build practical AI and automation solutions that make everyday operations easier.
+For ten years I was the person people called when the computer wasn't working. Today I'm the person they call to get AI working. One process at a time.
 
-My approach combines business thinking with hands-on technical execution. I start by understanding how a process works today, what needs to improve, and what success would look like. Then I design, build and validate a solution that fits the way people actually work.
+I sit with the people who do the work, find the process that holds them back most, build one solution, check that it works in practice, and only then expand.
 
-### Projects you can run yourself
+[LinkedIn](https://www.linkedin.com/in/evgeny-blekhman/) · [WhatsApp](https://wa.me/972586730072) · Hebrew, English and Russian
 
-My public portfolio includes working demonstrations and workshop materials that show how I approach AI, automation and practical training.
+### Everyday problems, working demonstrations
 
-| Project | What it shows |
+| The problem | The demonstration |
 |---|---|
-| [AI Lead Intake to CRM](https://github.com/evgenybl/ai-lead-intake-crm-demo) [![tests](https://github.com/evgenybl/ai-lead-intake-crm-demo/actions/workflows/ci.yml/badge.svg)](https://github.com/evgenybl/ai-lead-intake-crm-demo/actions/workflows/ci.yml) | Website enquiries are checked, the same enquiry is never written twice, and nothing is written until a person approves the exact plan. Runs on invented data, no account needed. |
-| [Microsoft 365 Hygiene Brief](https://github.com/evgenybl/m365-hygiene-brief-demo) [![tests](https://github.com/evgenybl/m365-hygiene-brief-demo/actions/workflows/tests.yml/badge.svg)](https://github.com/evgenybl/m365-hygiene-brief-demo/actions/workflows/tests.yml) | One page a manager can decide on, and a work list for the administrator from the Yes answers only. Read-only checks in PowerShell, shown on an invented tenant. |
-| [Practical AI at Work: a workshop kit](https://github.com/evgenybl/practical-ai-workshop-kit) [![tests](https://github.com/evgenybl/practical-ai-workshop-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/evgenybl/practical-ai-workshop-kit/actions/workflows/ci.yml) | A 90-minute hands-on session for non-technical teams: brief an AI assistant well, check what it gives back, and know what never to paste. Offline workbook and instructor guide. |
-| [AI Collections Follow-up](https://github.com/evgenybl/ai-collections-followup-demo) [![tests](https://github.com/evgenybl/ai-collections-followup-demo/actions/workflows/tests.yml/badge.svg)](https://github.com/evgenybl/ai-collections-followup-demo/actions/workflows/tests.yml) | Who to call first and what to say: a ranked call list and reminder drafts from an unpaid-invoices sheet, every figure checked against it, each draft approved by a person. Invented data. |
-| [n8n Automation Workshop Lab](https://github.com/evgenybl/n8n-automation-workshop-lab) [![tests](https://github.com/evgenybl/n8n-automation-workshop-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/evgenybl/n8n-automation-workshop-lab/actions/workflows/ci.yml) | Build a lead-intake flow in n8n that refuses bad input, stops duplicates, waits for a person's approval and says what failed. Two planned sessions, workflows tested in CI. |
+| Unpaid invoices are chased by hand | [AI Collections Follow-up](https://github.com/evgenybl/ai-collections-followup-demo): who to call first, and drafts of the reminders. A person approves every draft. |
+| Website enquiries get lost or entered twice | [AI Lead Intake to CRM](https://github.com/evgenybl/ai-lead-intake-crm-demo): each enquiry is checked, and nothing is written to the customer list until a person approves. |
+| The team uses AI without checking it | [Practical AI at Work](https://github.com/evgenybl/practical-ai-workshop-kit): a 90-minute workshop kit for people who are not technical. |
+| Nobody checks who still has access and paid licences | [Microsoft 365 Hygiene Brief](https://github.com/evgenybl/m365-hygiene-brief-demo): one page a manager can decide on, and a work list for the administrator. |
+| Office staff want to build automations themselves | [n8n Automation Workshop Lab](https://github.com/evgenybl/n8n-automation-workshop-lab): a two-session lab, no programming needed. |
 
-Each project's README states its limits: what was tested, and what was not.
+![A page that ranks unpaid invoices, shows who to call first and waits for a person's decision on each reminder](https://raw.githubusercontent.com/evgenybl/ai-collections-followup-demo/main/docs/img/report.png)
 
-### How these projects are built
+*AI Collections Follow-up, on invented data.*
 
-- The AI drafts, a script verifies, a person approves.
-- Data that a tool does not need never reaches it.
-- Every figure an AI writes in digits is checked against its source before a person reads it.
-- A limit is stated in the README, not left for the reader to find.
-- Built with Claude Code under my direction. Every claim on a project page is backed by a test or a run you can repeat.
+These are my own demonstrations on invented data, not client work. Each project page says what was tested and what was not.
+
+### Larger work, in private repositories
+
+- **AI operations platform:** led the design and development of an internal platform to a working development version, with agents that carry out tasks, skills for business processes, knowledge search and external integrations.
+- **Multi-agent development:** set up and led an environment where several Claude Code agents worked in parallel, with CI, security scans and code review. Over 600 pull requests merged.
+- **AI art production agent (in development):** with a professional designer, building an agent that produces layered Photoshop files for game screens.
+- **AI governance:** set the working rules for agents, including permissions, where human approval is required, and how decisions are recorded.
 
 ### Background
 
-I bring 10+ years in IT, including enterprise systems administration and the delivery of business-critical solutions.
+Over 10 years in computing, five of them as a system administrator at a national transportation company: technical lead of a VMware Horizon VDI project for about 1,000 users, and one of three administrators responsible for about 1,000 servers.
 
-At a national transportation company, I worked with complex Microsoft infrastructure and led the technical side of a VMware Horizon VDI environment serving approximately 1,000 users.
+Reference code built on those years: [PowerShell-Enterprise-Toolkit](https://github.com/evgenybl/PowerShell-Enterprise-Toolkit) and [m365-graph-api-toolkit](https://github.com/evgenybl/m365-graph-api-toolkit).
 
-That experience shapes how I approach AI and automation today: understand the real problem, keep the scope clear, validate the result, and make it reliable in everyday operations.
-
-Today, I work with Claude Code, ChatGPT, n8n, APIs, Microsoft 365 and workflow automation. I also build and operate my own AI-enabled systems to develop, test and refine practical approaches.
-
-### Reference code from my years in IT
-
-| Repository | What it is |
-|---|---|
-| [PowerShell-Enterprise-Toolkit](https://github.com/evgenybl/PowerShell-Enterprise-Toolkit) [![tests](https://github.com/evgenybl/PowerShell-Enterprise-Toolkit/actions/workflows/tests.yml/badge.svg)](https://github.com/evgenybl/PowerShell-Enterprise-Toolkit/actions/workflows/tests.yml) | Ten administration scripts for Microsoft 365, Active Directory, Entra ID and Exchange Online. Reference code: the tests run every script under stub modules with invented data, on Windows and Linux; no script was run against a live tenant or domain from the repository. |
-| [m365-graph-api-toolkit](https://github.com/evgenybl/m365-graph-api-toolkit) [![tests](https://github.com/evgenybl/m365-graph-api-toolkit/actions/workflows/tests.yml/badge.svg)](https://github.com/evgenybl/m365-graph-api-toolkit/actions/workflows/tests.yml) | Three Python reports over Microsoft Graph. Reference code: the tests run the scripts against an in-memory fake of Microsoft Graph with invented data; the scripts were not run against a live tenant from the repository. |
-
-### What I can help with
-
-- **Business automation and integrations:** reduce repetitive work and connect existing tools and systems.
-- **AI adoption and training:** practical workshops, team sessions and one-to-one guidance built around real tasks.
-- **Solution development:** turn a business problem into a clearly scoped, tested solution, from discovery through implementation.
-
-I work in Hebrew, English and Russian.
-
-If you have a process that takes too much time, creates unnecessary manual work or keeps getting stuck, send me a message on [LinkedIn](https://www.linkedin.com/in/evgeny-blekhman/). I would be interested to understand what a better outcome would look like for your business.
+I work with Claude Code, ChatGPT, n8n, MCP, APIs and Microsoft 365. The demonstrations were built with Claude Code under my direction.
